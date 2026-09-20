@@ -1,0 +1,24 @@
+# Local configuration / secrets
+Backend/src/main/resources/application.properties
+
+# Build output
+target/
+Backend/target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Old duplicate project
+decision lensai/
+
+# Node
+Frontend/node_modules/
+Frontend/dist/
+
+# Environment files
+Frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
