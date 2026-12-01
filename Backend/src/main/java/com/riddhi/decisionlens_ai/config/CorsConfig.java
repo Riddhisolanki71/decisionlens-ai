@@ -1,3 +1,4 @@
+
 package com.riddhi.decisionlens_ai.config;
 
 import org.springframework.context.annotation.Bean;
@@ -17,7 +18,10 @@ public class CorsConfig {
             public void addCorsMappings(CorsRegistry registry) {
 
                 registry.addMapping("/**")
-                        .allowedOrigins("http://localhost:5173")
+                        .allowedOrigins(
+                                "http://localhost:5173",
+                                "https://decisionlens-ai-frontend.vercel.app"
+                        )
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*");
             }
